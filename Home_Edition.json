@@ -14,7 +14,7 @@
             "ext": "./lib/douban.json",
             "indexs": 1,
             "key": "豆瓣",
-            "name": "🫛豆瓣推荐",
+            "name": "🧆🫛豆瓣推荐",
             "searchable": 0,
             "type": 3
         },
@@ -157,7 +157,7 @@
         },
         {
             "key": "电影天堂影视",
-            "name": "📽┃0️⃣4️⃣┃电影天堂┃影视",
+            "name": "📽┃电影天堂┃影视",
             "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/?ac=list",
             "filterable": 0,
             "quickSearch": 0,
