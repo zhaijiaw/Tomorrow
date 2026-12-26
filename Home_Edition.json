@@ -4,6 +4,11 @@
             "name": "央视网",
             "type": 0,
             "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
+        },
+        {
+            "name": "央视网new",
+            "type": 0,
+            "url": "https://gh-proxy.com/https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all.m3u8"
         }
     ],
     "logo": "https://picrd.com/raw/lb2UC6zBryI.png",
